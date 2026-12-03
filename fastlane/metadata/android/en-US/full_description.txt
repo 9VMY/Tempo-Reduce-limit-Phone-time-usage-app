@@ -1,0 +1,15 @@
+<p>Tempo helps you use your phone less, without the guilt trip. It's a quiet, black-and-white, dot-matrix app with Mochi, a tiny pixel cat who keeps you company.</p>
+<p><b>Limits that hold</b></p>
+<ul><li>Daily limits for apps, whole categories and websites, with different weekday and weekend times</li>
+<li>Choose what happens: block without extensions, block with a PIN, block with +5/+15 minute extensions, go home, or just notify</li>
+<li>See every app in each category and switch any app in or out</li></ul>
+<p><b>Downtime and focus</b></p>
+<ul><li>Scheduled downtime where only exempt apps, calls and Settings work</li>
+<li>Focus sessions (from Tempo Launcher) that block like downtime</li>
+<li>Block YouTube Shorts, Instagram Reels, chosen apps, websites and Play Store installs</li></ul>
+<p><b>A goal you can see</b></p>
+<ul><li>A daily "keep it under" goal on a round dot-matrix display</li>
+<li>Day and week reports: hourly dot charts, categories, apps, websites and unlocks</li></ul>
+<p><b>Hard to cheat, private by design</b></p>
+<ul><li>Optional PIN and tamper protection</li><li>No account, no ads, no tracking: everything stays on your phone</li></ul>
+<p>Uses an accessibility service only to see which app or website is on screen so it can enforce your limits. It reads no personal content and sends nothing anywhere.</p>

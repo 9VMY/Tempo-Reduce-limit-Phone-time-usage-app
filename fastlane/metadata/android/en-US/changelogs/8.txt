@@ -1,0 +1,6 @@
+New Nothing-style pixel design and a kawaii pixel cat icon.
+Daily "keep it under" goal replaces the weekly percentage.
+New limit option: block without extensions.
+See and switch every app inside each category.
+Focus sessions from Tempo Launcher now block like downtime.
+Fixed "by now yesterday" sometimes showing all of yesterday.

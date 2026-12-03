@@ -1,0 +1,26 @@
+<resources>
+    <style name="AppTheme" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:colorAccent">#D71921</item>
+        <item name="android:colorPrimary">#D71921</item>
+        <item name="android:windowBackground">@color/bg</item>
+        <item name="android:statusBarColor">@color/bg</item>
+        <item name="android:navigationBarColor">@color/bg</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+    <style name="DlgLight" parent="android:Theme.Material.Light.Dialog.Alert">
+        <item name="android:colorAccent">#D71921</item>
+        <item name="android:windowBackground">@drawable/dlg_light</item>
+    </style>
+    <style name="DlgDark" parent="android:Theme.Material.Dialog.Alert">
+        <item name="android:colorAccent">#D71921</item>
+        <item name="android:windowBackground">@drawable/dlg_dark</item>
+    </style>
+    <style name="DlgVelvet" parent="android:Theme.Material.Dialog.Alert">
+        <item name="android:colorAccent">#D71921</item>
+        <item name="android:windowBackground">@drawable/dlg_velvet</item>
+    </style>
+    <style name="BlockTheme" parent="AppTheme">
+        <item name="android:windowAnimationStyle">@android:style/Animation.Dialog</item>
+    </style>
+    <color name="bg">#E9E9E6</color>
+</resources>

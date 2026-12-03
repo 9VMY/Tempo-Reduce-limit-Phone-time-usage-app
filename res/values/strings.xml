@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Tempo</string>
+    <string name="acc_desc">Tempo uses this to see which app or website is on screen, so it can enforce your limits, downtime, YouTube Shorts block and website blocks. Nothing is collected or sent anywhere: everything stays on your phone.</string>
+    <string name="acc_summary">Enforces your screen time limits</string>
+</resources>
